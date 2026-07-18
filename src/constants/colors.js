@@ -1,0 +1,33 @@
+export const darkColors = {
+  background: "#121113",
+  card: "#121212",
+  popover: "#121113",
+  border: "#222222",
+  input: "#222222",
+  primary: "#E78A53",
+  primaryForeground: "#121113",
+  secondary: "#5F8787",
+  accent: "#333333",
+  textPrimary: "#C1C1C1",
+  textSecondary: "#888888",
+  success: "#5F8787",
+  warning: "#FBCB97",
+  danger: "#EF4444",
+};
+
+export const lightColors = {
+  background: "#F3F3F3",
+  card: "#FFFFFF",
+  popover: "#FFFFFF",
+  border: "#E5E5E5",
+  input: "#E5E5E5",
+  primary: "#D87943",
+  primaryForeground: "#FFFFFF",
+  secondary: "#5F8787",
+  accent: "#333333",
+  textPrimary: "#111827",
+  textSecondary: "#6B7280",
+  success: "#5F8787",
+  warning: "#FBCB97",
+  danger: "#EF4444",
+};
