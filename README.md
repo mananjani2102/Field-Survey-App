@@ -1,56 +1,152 @@
-# Welcome to your Expo app 👋
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=E78A53&height=200&section=header&text=Field%20Survey%20App&fontSize=42&fontColor=121113&fontAlignY=38&animation=fadeIn" width="100%" alt="Header Wave" />
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+  <p align="center">
+    <strong>A Enterprise-Grade Mobile Application for Field Data Collection and Survey Management</strong>
+  </p>
 
-## Get started
+  <p align="center">
+    <img src="https://img.shields.io/badge/Expo-v52.0-E78A53?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+    <img src="https://img.shields.io/badge/React_Native-v0.76-121113?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+    <img src="https://img.shields.io/badge/Expo_Router-v4.0-E78A53?style=for-the-badge&logo=expo&logoColor=white" alt="Expo Router" />
+    <img src="https://img.shields.io/badge/JavaScript-ES6+-121113?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+    <img src="https://img.shields.io/badge/License-MIT-E78A53?style=for-the-badge" alt="License" />
+  </p>
+</div>
 
-1. Install dependencies
+---
 
+## Executive Overview
+
+Field Survey App is a robust cross-platform mobile solution engineered for field operations, data collection, and real-time site audit management. Built on React Native and Expo Router, the application delivers a seamless experience with offline-first data persistence, location awareness, multimedia integration, and modular workflow management.
+
+The UI architecture follows clean design tokens with warm orange primary accents (`#E78A53`), slate neutrals, and full support for dynamic Light and Dark theme modes.
+
+---
+
+## Core Capabilities
+
+### Dashboard & Analytics
+* Real-time metrics overview with dynamic greetings and daily survey progress trackers.
+* Quick-action shortcuts for swift survey creation and recent submission audits.
+* Compact student and site inspector profile cards.
+
+### Survey Data Engine
+* Interactive multi-step survey submission workflow.
+* Dynamic priority classification (Low, Medium, High).
+* Integrated custom date pickers and validated form input modules.
+* Comprehensive survey history with detailed view capabilities.
+
+### Device Hardware Integration
+* **Location Services**: Geolocation coordinate tracking for survey site verification.
+* **Camera System**: Direct photo capturing and site evidence attachment.
+* **Contacts Access**: Fast lookup and assignment of survey supervisors or clients.
+* **Clipboard Utilities**: Rapid data copying and payload sharing across tools.
+* **Notification System**: Status updates and local push notification dispatch.
+
+---
+
+## Tech Stack & Architecture
+
+### Core Technologies
+* **Framework**: React Native with Expo SDK 52+
+* **Routing**: Expo Router (File-based navigation with Drawer + Bottom Tabs)
+* **State Management**: React Context API (Modular Providers)
+* **Storage**: Async Storage persistent local cache
+* **Styling System**: Dynamic Design Tokens (Colors, Typography, Spacing, Radii)
+
+### Application Architecture
+
+```
+field-survey-app/
+├── assets/                 # App assets, branding icons, tab assets
+│   ├── expo.icon/          # Native adaptive icons and background assets
+│   └── images/             # UI image assets and custom tab icons
+└── src/
+    ├── app/                # Expo Router routes (file-based navigation)
+    │   ├── (drawer)/       # Drawer menu screens (Settings, Camera, Location...)
+    │   │   └── (tabs)/     # Bottom tab screens (Dashboard, History, New Survey...)
+    │   └── survey/         # Dynamic route for survey details [id].jsx
+    ├── components/         # Reusable UI components (Button, Card, Modals...)
+    ├── constants/          # Design tokens (colors, typography, spacing, radii)
+    ├── features/           # Feature-based domain modules
+    │   ├── dashboard/      # Dashboard components and custom hooks
+    │   └── survey-form/    # Survey creation components and validation logic
+    ├── providers/          # Global context providers (Theme, Survey, Profile...)
+    ├── services/           # Async storage and data service helpers
+    ├── theme/              # Centralized theme context and theme configuration
+    ├── types/              # Domain data model definitions
+    └── utils/              # Helper utilities (date formatting, unique ID generation)
+```
+
+---
+
+## State Management Architecture
+
+The project relies on clean Context Providers for localized and global state encapsulation:
+
+1. **ThemeProvider**: Controls application-wide dark and light visual themes using predefined token sets.
+2. **SurveyProvider**: Handles survey state creation, retrieval, filtering, and local persistence.
+3. **ProfileProvider**: Manages active inspector profile metadata.
+4. **NotificationProvider**: Coordinates local system banners and operational alerts.
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+Ensure you have Node.js (v18+) and npm installed on your system.
+
+* Node.js LTS version
+* Expo Go app on mobile device OR Android Studio / Xcode for emulators
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/mananjani2102/Field-Survey-App.git
+   ```
+
+2. Navigate into the project directory:
+   ```bash
+   cd Field-Survey-App
+   ```
+
+3. Install project dependencies:
    ```bash
    npm install
    ```
 
-2. Start the app
-
+4. Launch the Expo development server:
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+### Execution Options
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+* Press `a` to run on Android Emulator.
+* Press `i` to run on iOS Simulator.
+* Scan the QR code using Expo Go (Android) or Camera app (iOS) to test on a physical device.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+## Code Quality & Standards
 
-When you're ready, run:
+This repository adheres to strict linting rules and code organization practices:
 
-```bash
-npm run reset-project
-```
+* **ESLint Configuration**: Pre-configured linting rules via `eslint.config.js`.
+* **TypeScript Support**: Configured TypeScript type definitions in `tsconfig.json`.
+* **Clean Code**: Feature-folder separation separating view layers from hooks and business logic.
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-### Other setup steps
+## License
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for complete details.
 
-## Learn more
+---
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=E78A53&height=120&section=footer" width="100%" alt="Footer Wave" />
+</div>
