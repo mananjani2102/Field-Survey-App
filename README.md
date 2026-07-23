@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=E78A53&height=200&section=header&text=Field%20Survey%20App&fontSize=42&fontColor=121113&fontAlignY=38&animation=fadeIn" width="100%" alt="Header Wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=E78A53&height=180&section=header&text=Field%20Survey%20App&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" width="100%" alt="Header Wave" />
 
   <p align="center">
-    <strong>A Enterprise-Grade Mobile Application for Field Data Collection and Survey Management</strong>
+    <strong>An Enterprise-Grade Mobile Application for Field Data Collection and Survey Management</strong>
   </p>
 
   <p align="center">
